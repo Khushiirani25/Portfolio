@@ -15,11 +15,11 @@ function Footer() {
     <Container fluid className="footer">
       <Row>
         <Col md="4" className="footer-copywright">
-          <h3>Designed and Developed by Ayush Sharma</h3>
+          <h3>Designed and Developed by Khushi Rani</h3>
         </Col>
         <Col md="4" className="footer-copywright">
           <Col md="4" className="footer-copywright">
-            <h3>Copyright © {year} AS</h3>
+            <h3>Copyright © {year} KR</h3>
           </Col>
         </Col>
         <Col md="4" className="footer-body">
@@ -32,7 +32,7 @@ function Footer() {
           >
             <li className="social-icons">
               <a
-                href="https://github.com/Ayush-1504"
+                href="https://github.com/Khushiirani25"
                 style={{ color: "white" }}
                 target="_blank"
                 rel="noopener noreferrer"
@@ -52,7 +52,7 @@ function Footer() {
             </li>
             <li className="social-icons">
               <a
-                href="https://www.linkedin.com/in/ayush-sharma-726660265?utm_source=share&utm_campaign=share_via&utm_content=profile&utm_medium=android_app"
+                href="https://www.linkedin.com/in/khushi-rani-9282b02aa/"
                 style={{ color: "white" }}
                 target="_blank"
                 rel="noopener noreferrer"
@@ -62,7 +62,7 @@ function Footer() {
             </li>
             <li className="social-icons">
               <a
-                href="https://www.instagram.com/imayu_sh_?igsh=dzVxbTYxa25hejdh"
+                href="https://instagram.com"
                 style={{ color: "white" }}
                 target="_blank"
                 rel="noopener noreferrer"
